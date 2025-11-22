@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Structure Demo</title>
+</head>
+<body></body>
+    <h1>Complex HTML Structure Demo</h1>
+    <p>A sample page with tables, forms, and nested lists</p>
+    <h2>Registration Form</h2>
+
+    <!-- PERSONAL INFOMATION -->
+    <fieldset>
+    <legend>
+        <h4> personal Information </h4>
+    </legend>
+
+    <!-- FULL NAME -->
+    <div>
+    Full Name :
+        <input type="text" placeholder="Enter your name">
+    </div>
+
+    <!-- EMAIL -->
+    <div>
+        <br> Email Address :
+           <input type="email" placeholder="Email">
+    </div>
+
+    <!-- DATE OF BIRTH -->
+    <div>
+        <br>Date of Birth :
+            <input type="date" placeholder="DOB">
+    </div>
+
+    <!-- GENDER -->
+    <div>
+        <br>Gender :
+            <select name="gender" id="gender">
+                <option value="Female"> Female </option>
+                <option value="Male"> Male </option>
+            </select>
+    </div>
+    </fieldset>
+    
+    <!-- ACCOUNT DETAILS -->
+    <fieldset>
+    <legend>
+        <h4> Details </h4>
+    </legend>
+
+    <!-- USERNAME -->
+    Username :
+            <input type="text" placeholder="">
+
+    <!-- PASSWORD -->        
+    <div>
+        <br> password :
+           <input type="password" >
+    </div>
+
+    <!-- CHECKBOX -->
+    &nbsp;
+    <div>
+        <label for="box">
+            <input type="checkbox" value="Accept Terms and Condition" id="box">Accept Terms and Condition
+        </label>
+    </div>
+
+    <!-- SUBMIT -->
+    &nbsp;
+    <div>
+        <input type="submit">
+    </div>
+    </fieldset>
+
+    <h2> Advanced Complex Table Structure </h2>
+    <table border ="1" style= "border-collapse: collapse;">
+        <thead>
+            <!-- HEADER -->
+            <tr>
+                <th rowspan="2">Department</th>
+                <th colspan="2">Employee Details</th>
+                <th rowspan="3">Performance</th>
+                <th rowspan="2">Action</th> 
+             <tr>
+                <th colspan="1">Name</th>
+                <th colspan="1">Email</th>
+            </tr>
+        </tr>
+        <tbody>
+            <tr>
+                <!-- DEPARTMENT -->
+                <td>Developments</td>
+
+                <!-- NAME -->
+                 <!-- DEVELOPMENT -->
+                <td colspan="1">
+                    <b>John Doe</b>
+                    <div>
+                    Team Lead
+                    </div>
+                
+                <hr>
+                    <div>
+                        <b>
+                            Sarah Smith
+                        </b>
+                    </div>
+                    <div>
+                        Senior Developer
+                    </div>
+                    <hr>
+                    <div>
+                        <input type="text" placeholder="Entre new name">
+                    </div>
+                </td>
+                <!-- EMAIL -->
+                 <!-- DEVELOPMENT -->
+                 <td>
+                    john@example.com
+                    <hr>
+                         &nbsp;
+                    <div>
+                        Sarah@example.com
+                    </div>
+                    <hr>
+                    
+                    <div>
+                        <input type="email" placeholder="Entre email">
+                    </div>
+                 </td>
+                 
+                 <td>
+                    <!-- PERFORMANCE TABLE -->
+                     <!-- DEVELOPMENT -->
+                           &nbsp;
+                 <table border="1" style= "border-collapse: collapse;">
+                    <thead>
+                        <div>
+                        <tr>
+                            <th colspan="2">Q1 Progress</th>
+                    <tbody>
+                        <tr>
+                           <td> projects</td> 
+                           <td>4</td>
+                    </tr>
+                    <tr>
+                        <td>
+                            Rating
+                        </td>
+                        <td>
+                            8/10
+                        </td>
+                    </tr>
+                </tbody>
+                        </tr>
+                    </div>
+                    </thead>
+                 </table>
+                 </div>
+                    <hr>
+                    
+                        <ul>
+                            <li>
+                                On Track
+                            </li>
+                            <li>
+                                Attends daily standups
+                            </li>
+                            <li>
+                                Completed 95% tasks
+                            </li>
+                        </ul>                          
+                 </td>
+                 <!-- ACTION -->
+                  <!-- DEVELOPMENT -->
+                 <td colspan="3">
+                    <input type="button" value="Edit">
+                    <div>
+                    <input type="button" value="Remove">
+                    <hr>
+                    </div>
+                        <input type="button" value="Edit">
+                
+                    <div>
+                    <input type="button" value="Remove">
+                 </td>
+            </tr>
+
+            <tr>
+                <td>
+                    Human Resources
+                </td>
+                <!-- NAME -->
+                 <!-- HUMAN RESOURCES -->
+                
+                <td rowspan="2">
+                 
+                    Ayesha Khan
+                &nbsp;
+                    <hr>Input New HR
+                </td>
+
+                <!-- EMAIL -->
+                <!-- HUMAN RESOURCES -->
+
+                 <td>
+                    <br>
+                    ayesha2company               
+                    <hr>
+                    <input type="email" placeholder="hf@example.com">
+                 </td>
+                 <td>
+                    &nbsp;
+                    <table border="1">
+                        <thead>
+                            <tr>
+                                <th>
+                                    Interviews
+                                </th>
+                                <th>
+                                    Status
+                                </th>
+                                <tbody>
+                                    <tr>
+                                        <td>
+                                            12 Conducted
+                                        </td>
+                                        <td>
+                                            Good
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </tr>
+                        </thead>
+                    </table>
+                     <hr>
+
+                    <select>
+                        <option>active</option>
+                    </select>
+                 </td>
+                 <td>
+                    </div>
+                       <input type="button" value="Edit">
+                    <hr>
+                    <div>
+                    <input type="button" value="Remove">
+
+                 </td>
+                 <tr>
+
+                    <td colspan="5">
+                     
+                        Total Departments:2 |Total Employees Listed;4             
+                     
+                        
+                    </td>
+                   
+                 </tr> 
+               
+    
+</body>
+</html>
